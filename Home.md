@@ -1,1 +1,1 @@
-Welcome
+Step by step process on how to modify pulse sequences in Bruker.
