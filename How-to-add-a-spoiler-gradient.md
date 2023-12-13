@@ -1,29 +1,29 @@
-### Goal
+# Goal
 
 * Add a spoiler gradient amplitude in percent of the maximum gradient (SliceSpoilGrad).
 * Add duration of the gradient spoiler in ms (SliceSpoilGradDur).
 
-### Steps
+# Steps
 
-# Modify **parsDefinition.h** file
-
-
-# Modify **parsRelations.h** file
+### Modify **parsDefinition.h** file
 
 
-# Modify **yourNamePPG.xml** file
+### Modify **parsRelations.h** file
 
 
-# Modify **parsLayout.h** file
+### Modify **yourNamePPG.xml** file
 
 
-# Modify **initMeth.h** file
+### Modify **parsLayout.h** file
 
 
-# Modify **backbone.c** file
+### Modify **initMeth.h** file
 
 
-# Modify **BaseLevelRelations.c** file
+### Modify **backbone.c** file
 
 
-# Modify **yourNamePPG.ppg** file
+### Modify **BaseLevelRelations.c** file
+
+
+### Modify **yourNamePPG.ppg** file
