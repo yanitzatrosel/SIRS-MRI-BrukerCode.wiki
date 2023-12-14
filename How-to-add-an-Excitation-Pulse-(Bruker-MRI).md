@@ -11,15 +11,24 @@ Add the following changes:
 
 <img width="335" alt="Screenshot 2023-12-13 at 8 47 33 PM" src="https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/assets/141436347/687dff0d-6f71-4856-b4cf-2e14ffcd35b2">
 
+
 <img width="289" alt="Screenshot 2023-12-13 at 8 49 35 PM" src="https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/assets/141436347/a5477d45-8e0b-4601-b3be-955e0edd9ddb">
+
 
 <img width="366" alt="Screenshot 2023-12-13 at 8 50 02 PM" src="https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/assets/141436347/c740b8aa-40c9-40eb-9507-2f2bc30cb585">
 
 Note: 'relations backbone;'means that this pulse can be edited. Otherwise, write instead 'editable false;'. 
+
 <img width="173" alt="Screenshot 2023-12-13 at 8 50 45 PM" src="https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/assets/141436347/deffa017-7561-44d4-893b-057bd78318dc">
 
 ### Modify **[parsRelations.h](https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/blob/main/parsRelations.c)** file
-Add the following changes
+Add the following changes:
+
+<img width="503" alt="Screenshot 2023-12-13 at 9 05 42 PM" src="https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/assets/141436347/b8b98bc1-2642-4fcf-9847-8ffa7fc10acf">
+
+<img width="800" alt="Screenshot 2023-12-13 at 9 06 09 PM" src="https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/assets/141436347/f706ca61-edce-4327-ae0c-6211b1d239d8">
+
+
 
 ### Modify **yourNamePPG.xml** file
 
