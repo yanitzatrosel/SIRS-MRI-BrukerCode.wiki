@@ -5,7 +5,7 @@ In MRI, the idea of an excitation pulse is to tip the net magnetization from equ
 
 # Steps
 
-### Modify **parsDefinition.h** file
+### Modify **[parsDefinition.h](https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/blob/main/parsDefinition.h)** file
 
 
 ### Modify **parsRelations.h** file
