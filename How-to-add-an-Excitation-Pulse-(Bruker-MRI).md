@@ -54,10 +54,25 @@ Here, we can change the default flip angle and the shape of the pulse:
 Other pulse shapes can be: bp32, bp, gauss512, gauss, HalfGauss, termite, sech, sinc10H, sinc3, sinc7H, sinc, calculated.
 
 
-### Modify **backbone.c** file
+### Modify **[backbone.c](https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/blob/main/backbone.c)** file
+Add the following changes:
+
+<img width="603" alt="Screenshot 2023-12-13 at 9 48 34 PM" src="https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/assets/141436347/f33848f2-5a6a-4df2-9cd0-06697f69adce">
+
+Also, every minute/second added in the main ppg needs to be added here too:
+
+<img width="414" alt="Screenshot 2023-12-13 at 9 49 12 PM" src="https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/assets/141436347/02d8edf0-d86c-4e8e-9c44-540398a59ec6">
 
 
-### Modify **BaseLevelRelations.c** file
+### Modify **[BaseLevelRelations.c](https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/blob/main/BaseLevelRelations.c)** file
+Add the following:
+
+<img width="536" alt="Screenshot 2023-12-13 at 9 53 05 PM" src="https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/assets/141436347/ad6723e2-40a2-4823-8194-882868c815d4">
+
 
 
 ### Modify **yourNamePPG.ppg** file
+
+In my case, I am adding the SIRS preparation pulses before the EPI sequence, which it is [here](https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/blob/main/ytEPI.ppg).
+
+<img width="507" alt="Screenshot 2023-12-13 at 9 55 15 PM" src="https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/assets/141436347/ea01e479-12cb-49ad-9111-a495ffda71a5">
