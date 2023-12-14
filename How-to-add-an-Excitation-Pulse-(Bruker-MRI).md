@@ -8,6 +8,7 @@ Note: Remember to keep consistent with the changes in the name of the new pulse.
 
 ### Modify **[parsDefinition.h](https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/blob/main/parsDefinition.h)** file
 Add the following changes:
+
 <img width="335" alt="Screenshot 2023-12-13 at 8 47 33 PM" src="https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/assets/141436347/687dff0d-6f71-4856-b4cf-2e14ffcd35b2">
 
 <img width="289" alt="Screenshot 2023-12-13 at 8 49 35 PM" src="https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/assets/141436347/a5477d45-8e0b-4601-b3be-955e0edd9ddb">
