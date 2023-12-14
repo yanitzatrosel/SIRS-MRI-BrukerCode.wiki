@@ -6,6 +6,8 @@ In MRI, the idea of an excitation pulse is to tip the net magnetization from equ
 # Steps
 Note: Remember to keep consistent with the changes in the name of the new pulse.
 
+Click on each file name to redirect to the full respective file. 
+
 ### Modify **[parsDefinition.h](https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/blob/main/parsDefinition.h)** file
 Add the following changes:
 
@@ -38,10 +40,18 @@ Include the following changes:
 <img width="501" alt="Screenshot 2023-12-13 at 9 14 41 PM" src="https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/assets/141436347/1c9c9647-5d70-4048-ac8f-622c079dcd43">
 
 
-### Modify **parsLayout.h** file
+### Modify **[parsLayout.h](https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/blob/main/parsLayout.h)** file
+Add the following lines in parclass:
+
+<img width="316" alt="Screenshot 2023-12-13 at 9 42 34 PM" src="https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/assets/141436347/b5b6924e-2fd9-4604-bbb7-7f294bc5f8f4">
 
 
-### Modify **initMeth.h** file
+### Modify **[initMeth.c](https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/blob/main/initMeth.c)** file
+Here, we can change the default flip angle and the shape of the pulse:
+
+<img width="576" alt="Screenshot 2023-12-13 at 9 44 18 PM" src="https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/assets/141436347/3725fd60-185d-4fb8-b3a0-67cf20df97fd">
+
+Other pulse shapes can be: bp32, bp, gauss512, gauss, HalfGauss, termite, sech, sinc10H, sinc3, sinc7H, sinc, calculated.
 
 
 ### Modify **backbone.c** file
