@@ -28,9 +28,14 @@ Add the following changes:
 
 <img width="800" alt="Screenshot 2023-12-13 at 9 06 09 PM" src="https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/assets/141436347/f706ca61-edce-4327-ae0c-6211b1d239d8">
 
+Note: In Exc2PulseAmplRel(void), it was erased 'HandleRFPulseAmplitudes();' and replace with 
+* STB_UpdateRFShapeAmplitude("Exc2PulseAmpl",Yes);
+* ATB_SetRFPulse ("Exc2Pul","ACQ_RfShapes[6]"); (Note:The number 6 must match the number that was assigned to the pulse, for example, p6:sp6).
 
+### Modify **[yourNamePPG.xml](https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/blob/main/ytEPI.xml)** file
+Include the following changes:
 
-### Modify **yourNamePPG.xml** file
+<img width="501" alt="Screenshot 2023-12-13 at 9 14 41 PM" src="https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode/assets/141436347/1c9c9647-5d70-4048-ac8f-622c079dcd43">
 
 
 ### Modify **parsLayout.h** file
